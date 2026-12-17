@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin">
+<title>theberly 會議卡片</title>
+<script src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:#363535;font:16px/1.6 "Hiragino Sans TC","Hiragino Sans CNS","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+header{background:#AEB0B4;padding:20px 16px 24px;position:relative;overflow:hidden}
+.logo{display:block;width:150px;height:auto}
+.deco{position:absolute;right:16px;top:16px;display:flex;gap:16px}.deco svg{width:26px;height:26px}
+main{max-width:440px;margin:auto;padding:32px 16px}
+h1{font-size:24px;line-height:1.35;margin:0;overflow-wrap:anywhere}
+p{margin:6px 0 0;overflow-wrap:anywhere}
+#when{color:#5A6669}
+#status{margin-top:24px;background:#EEF3F6;border-radius:12px;padding:14px 16px}
+#status.bad{background:#F7ECEE}
+button{width:100%;min-height:54px;margin-top:16px;border:0;border-radius:999px;background:#363535;color:#fff;font:inherit;font-size:17px;font-weight:600;cursor:pointer}
+button:focus-visible{outline:3px solid #A1BCCF;outline-offset:2px}
+#detail{font-size:13px;color:#5A6669;margin-top:12px}
+</style>
+</head>
+<body>
+<header><div class="deco" aria-hidden="true">
+    <svg viewBox="0 0 96.71 96.71"><path fill="#E7D59E" d="m96.71,47.93l-12.35,1.25c-18.48,1.87-33,16.65-34.55,35.16l-1.03,12.37-1.25-12.35c-1.87-18.48-16.65-33-35.16-34.55l-12.37-1.03,12.35-1.25c18.48-1.87,33-16.65,34.55-35.16l1.03-12.37,1.25,12.35c1.87,18.48,16.65,33,35.16,34.55l12.37,1.03Z"/></svg>
+    <svg viewBox="0 0 86.54 86.54"><polygon fill="#E3C5CA" points="66.14 57.25 69.06 78.68 49.56 69.33 36.47 86.54 29.29 66.14 7.87 69.06 17.22 49.56 0 36.47 20.4 29.29 17.48 7.87 36.98 17.22 50.07 0 57.25 20.4 78.68 17.48 69.33 36.98 86.54 50.07 66.14 57.25"/></svg>
+  </div>
+<svg class="logo" viewBox="0 0 540.48 107.27" role="img" aria-label="theberly"><g id="wm" fill="#fff"><path d="m28.36,67.82c0,2.47,1.23,3.7,3.7,3.7h11.1l1.23,1.23v12.33l-1.23,1.23h-11.1c-11.1,0-20.96-4.93-20.96-18.5v-27.13l-1.23-1.23H1.23l-1.23-1.23v-12.33l1.23-1.23h8.63l1.23-1.23v-11.1l1.23-1.23h14.8l1.23,1.23v11.1l1.23,1.23h13.56l1.23,1.23v12.33l-1.23,1.23h-13.56l-1.23,1.23v27.13Z"/><path d="m113.44,86.31h-14.8l-1.23-1.23v-35.76c0-6.17-2.47-11.1-9.86-11.1-8.63,0-13.56,4.93-13.56,16.03v30.83l-1.23,1.23h-14.8l-1.23-1.23V1.23l1.23-1.23h14.8l1.23,1.23v28.36h1.23c2.47-2.47,7.4-6.17,16.03-6.17,14.8,0,23.43,9.86,23.43,24.66v36.99l-1.23,1.23Z"/><path d="m184.96,60.42l-1.23,1.23h-38.23l-1.23,1.23c0,2.47,2.47,9.86,12.33,9.86,3.7,0,7.4-1.23,8.63-3.7l1.23-1.23h14.8l1.23,1.23c-1.23,7.4-7.4,18.5-25.89,18.5-20.96,0-30.83-14.8-30.83-32.06s9.86-32.06,29.59-32.06,29.59,14.8,29.59,32.06v4.93Zm-18.5-12.33c0-1.23-1.23-9.86-11.1-9.86s-11.1,8.63-11.1,9.86l1.23,1.23h19.73l1.23-1.23Z"/><path d="m230.58,87.55c-11.1,0-16.03-6.16-16.03-6.16h-1.23l-1.23,3.7-1.23,1.23h-13.56l-1.23-1.23V1.23l1.23-1.23h14.8l1.23,1.23v28.36h1.23s4.93-6.17,16.03-6.17c14.8,0,27.13,12.33,27.13,32.06s-12.33,32.06-27.13,32.06Zm-3.7-49.32c-9.86,0-13.56,7.4-13.56,17.26s3.7,17.26,13.56,17.26,13.56-7.4,13.56-17.26-3.7-17.26-13.56-17.26Z"/><path d="m324.29,60.42l-1.23,1.23h-38.22l-1.23,1.23c0,2.47,2.47,9.86,12.33,9.86,3.7,0,7.4-1.23,8.63-3.7l1.23-1.23h14.8l1.23,1.23c-1.23,7.4-7.4,18.5-25.89,18.5-20.96,0-30.83-14.8-30.83-32.06s9.86-32.06,29.59-32.06,29.59,14.8,29.59,32.06v4.93Zm-18.5-12.33c0-1.23-1.23-9.86-11.1-9.86s-11.1,8.63-11.1,9.86l1.23,1.23h19.73l1.23-1.23Z"/><path d="m374.85,39.46h-8.63c-9.86,0-13.56,4.93-13.56,16.03v29.59l-1.23,1.23h-14.8l-1.23-1.23V25.89l1.23-1.23h13.56l1.23,1.23,1.23,3.7h1.23s2.47-4.93,13.56-4.93h7.4l1.23,1.23v12.33l-1.23,1.23Z"/><path d="m402.8,86.31h-14.8l-1.23-1.23V1.23l1.23-1.23h14.8l1.23,1.23v83.85l-1.23,1.23Z"/><path d="m452.53,87.55c-4.93,12.33-9.86,19.73-27.13,19.73h-6.17l-1.23-1.23v-12.33l1.23-1.23h6.17c6.17,0,7.4-1.23,8.63-4.93v-1.23l-19.73-48.09v-12.33l1.23-1.23h11.1l1.23,1.23,14.8,41.92h1.23l14.8-41.92,1.23-1.23h11.1l1.23,1.23v12.33l-19.73,49.32Z"/></g><path id="star" fill="#E7D59E" stroke="#E7D59E" stroke-width="1.3" d="m512.69,53.68l-1.23-1.23v-19.73h-1.23l-13.56,13.56h-1.23l-1.23-1.23v-1.23l13.56-13.56v-1.23h-19.73l-1.23-1.23v-1.23l1.23-1.23h19.73v-1.23l-13.56-13.56v-1.23l1.23-1.23h1.23l13.56,13.56h1.23V1.9l1.23-1.23h1.23l1.23,1.23v19.73h1.23l13.56-13.56h1.23l1.23,1.23v1.23l-13.56,13.56v1.23h19.73l1.23,1.23v1.23l-1.23,1.23h-19.73v1.23l13.56,13.56v1.23l-1.23,1.23h-1.23l-13.56-13.56h-1.23v19.73l-1.23,1.23h-1.23Z"/></svg></header>
+<main>
+<h1 id="title">會議卡片</h1>
+<p id="when"></p>
+<p id="status" role="status">載入中…</p>
+<button id="go" type="button" hidden>選擇要傳給誰</button>
+<p id="detail"></p>
+</main>
+<script src="config.js"></script>
+<script src="card.js"></script>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); };
+  function say(t, bad) { $('status').textContent = t; $('status').className = bad ? 'bad' : ''; }
+  /* 從 LINE 打開時，參數會先包在 liff.state 裡，兩個地方都要找 */
+  function param(n) {
+    var q = new URLSearchParams(location.search);
+    if (q.get(n)) return q.get(n);
+    var s = q.get('liff.state');
+    return s ? new URLSearchParams(s.replace(/^[^?]*\?/, '')).get(n) : null;
+  }
+  function button(text, fn) { $('go').textContent = text; $('go').onclick = fn; $('go').hidden = false; }
+  var d = param('d'), m = d && MeetingCard.decode(d);
+  if (!d) { say('請從「theberly 會議卡片」工具選一場會議，再按「傳到 LINE」。'); return; }
+  if (!m) { say('會議資料不完整，請回到工具重新按一次「傳到 LINE」。', true); return; }
+  $('title').textContent = m.title; $('when').textContent = MeetingCard.when(m);
+  if (!window.LIFF_ID) { say('LINE 分享功能還沒設定完成。', true); return; }
+  function fail(e) {
+    say('沒有傳送成功，請再試一次。', true);
+    $('detail').textContent = [e && e.code, e && e.message || e].filter(Boolean).join('：');
+    button('再試一次', share);
+  }
+  async function share() {
+    $('go').hidden = true; $('detail').textContent = ''; say('選擇要傳給誰');
+    try {
+      var r = await liff.shareTargetPicker([MeetingCard.message(m)], { isMultiple: true });
+      if (r) { say('已傳送。'); if (liff.isInClient()) setTimeout(function () { liff.closeWindow(); }, 900); else button('再傳給其他人', share); }
+      else { say('已取消，卡片沒有傳出。'); button('選擇要傳給誰', share); }
+    } catch (e) { fail(e); }
+  }
+  (async function () {
+    try {
+      if (!window.liff) throw new Error('無法載入 LINE 元件，請檢查網路');
+      await liff.init({ liffId: window.LIFF_ID });
+      if (!liff.isLoggedIn()) { say('請先登入 LINE，才能選擇要傳給誰。'); button('登入 LINE', function () { liff.login({ redirectUri: location.href }); }); return; }
+      if (!liff.isApiAvailable('shareTargetPicker')) { say('這裡不能選擇傳送對象，請更新 LINE，或改用手機的 LINE 開啟。', true); return; }
+      if (liff.isInClient()) share(); else { say('確認會議後，選擇要傳給誰。'); button('選擇要傳給誰', share); }
+    } catch (e) { say('無法連線到 LINE。', true); $('detail').textContent = [e && e.code, e && e.message || e].filter(Boolean).join('：'); }
+  })();
+})();
+</script>
+</body>
+</html>
